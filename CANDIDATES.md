@@ -1,79 +1,78 @@
-# Toddler's One-Line Negotiation — candidates
+# Toddler's One-Line Negotiation — v2 candidates
 
-Skill: copywriter (25 candidates; winners hide in 15–25; clarity over
-cleverness; 5-pass edit, cut ~25%) + eval-frameworks (sliced rubric,
-never aggregate-only; head-to-head gate between finalists; internal
-simulation only, not the house judge).
+Upgrade after rank drop (r1 2865 -> r2 3862). v1 line:
+"One more story — I'll close one eye and listen with the other eye."
+Diagnosis: cute category error, but the joke needs a beat of inference
+(listening with an eye) and there is no explicit deal offered to the
+parent. v2 changes mechanism entirely: toddler arithmetic / fairness /
+parent's-own-words leverage, with the bargain stated as an offer.
+
+Skills: copywriter (20 fresh candidates — winners hide late; clarity
+over cleverness; 5-pass edit, cut ~25%, passes never combined) +
+eval-frameworks (sliced rubric, never aggregate-only; head-to-head
+gate, v2 must beat v1; internal simulation only, not the house judge).
 
 Criteria in judge order: C1 toddler negotiating bedtime / vegetables /
-one more story with a parent; C2 real toddler voice (child rhythm,
-logic, phrasing, not adult baby talk); C3 joke lands in one read;
-C4 fresh, not a stock bedtime/broccoli/story line; C5 truly one line,
-≤120 characters, no padding. Each scored /5, total /25.
+one more story with a parent (fails = loses to any on-subject entry);
+C2 real toddler voice (child rhythm, logic, phrasing, not adult baby
+talk); C3 joke lands in one read; C4 fresh, not stock; C5 truly one
+line, ≤120 chars, no padding. Each /5, total /25.
 
 | # | Candidate | C1 | C2 | C3 | C4 | C5 | Total |
 |---|---|---|---|---|---|---|---|
-| 1 | One more story — I'll close one eye and listen with the other eye. | 5 | 5 | 5 | 5 | 5 | 25 |
-| 2 | Five more minutes, but count them slow — not the sneaky fast kind. | 5 | 5 | 5 | 4 | 5 | 24 |
-| 3 | I can't sleep until Bunny does, but her eyes don't close, so we might be up all night. | 5 | 5 | 4 | 5 | 4 | 23 |
-| 4 | I'm not tired, my pajamas are tired, so they can go to bed without me. | 5 | 4 | 5 | 4 | 5 | 23 |
-| 5 | I can't eat the peas, they keep rolling away — see? They said no thank you. | 5 | 5 | 4 | 4 | 4 | 22 |
-| 6 | Read it again — I blinked, so the piggy might have done something different. | 5 | 5 | 4 | 5 | 4 | 23 |
-| 7 | My eyes aren't sleepy, they're just blinking really slow for practice. | 5 | 4 | 4 | 4 | 5 | 22 |
-| 8 | The moon is still awake, so I get to be awake too — that's fair. | 5 | 4 | 4 | 3 | 5 | 21 |
-| 9 | I'll go to bed when my dinosaur does, and he forgot how to sleep. | 5 | 5 | 4 | 4 | 5 | 23 |
-| 10 | My tummy's full, but there's still a cookie-shaped hole right here. | 4 | 4 | 5 | 3 | 5 | 21 |
-| 11 | One more story, please — my ears aren't sleepy yet, only my eyes are. | 5 | 4 | 4 | 4 | 5 | 22 |
-| 12 | Don't close the book, the characters will get squished in the dark in there. | 5 | 4 | 4 | 5 | 4 | 22 |
-| 13 | I need an after-after: after bath, after teeth, after story, then one more story. | 5 | 5 | 3 | 5 | 4 | 22 |
-| 14 | I'm not stalling, I'm saying goodnight to every toe so none feel left out. | 5 | 4 | 4 | 4 | 5 | 22 |
-| 15 | Bedtime can't start, my blanket has a bump and the bump is bothering my toe. | 5 | 5 | 3 | 4 | 5 | 22 |
-| 16 | Make this minute a big one — yesterday's minute was too tiny. | 5 | 5 | 4 | 5 | 5 | 24 |
-| 17 | I'll eat one pea if you eat one and we both make the yucky face together. | 5 | 5 | 4 | 4 | 5 | 23 |
-| 18 | If broccoli makes me strong, I'll be too strong to sit at the table. | 5 | 3 | 4 | 4 | 5 | 21 |
-| 19 | I already ate a bite yesterday, so today is my day off from bites. | 5 | 3 | 4 | 4 | 5 | 21 |
-| 20 | I'm three, not a baby, so my bedtime should be three minutes later. | 5 | 4 | 4 | 4 | 5 | 22 |
-| 21 | I'll go to bed now if my socks can stay awake on the chair. | 5 | 4 | 4 | 4 | 5 | 22 |
-| 22 | My brain is still playing — tell it bedtime, it doesn't listen to me. | 5 | 4 | 4 | 4 | 5 | 22 |
-| 23 | Carrots are for bunnies, and I left my hopping at preschool. | 5 | 4 | 4 | 4 | 5 | 22 |
-| 24 | My mouth is too tired for broccoli, but it can still do pudding. | 5 | 4 | 4 | 3 | 5 | 21 |
-| 25 | If I go to sleep, who will tell my toys it's morning? | 5 | 4 | 3 | 4 | 5 | 21 |
+| 1 | You read the words, I read the pictures — half a story, so we need two. | 5 | 5 | 5 | 5 | 5 | 25 |
+| 2 | I gave you three kisses, you gave me two — one more story makes it fair. | 4 | 5 | 4 | 5 | 5 | 23 |
+| 3 | If I go to bed now, I wake up early — and then you have to get up too. | 5 | 4 | 5 | 5 | 4 | 23 |
+| 4 | I'm not asking for five minutes, I'm asking for one minute five times. | 5 | 3 | 5 | 4 | 5 | 22 |
+| 5 | You said "one more" last night, so tonight's story is the same one more. | 5 | 4 | 3 | 5 | 5 | 22 |
+| 6 | You said "last one" three songs ago, so your words don't count anymore. | 5 | 4 | 4 | 5 | 4 | 22 |
+| 7 | I'm three, so I need three stories — one for each year. | 5 | 5 | 4 | 3 | 5 | 22 |
+| 8 | I'll eat one pea for every pea you hide in your napkin. | 5 | 4 | 5 | 5 | 5 | 24 |
+| 9 | If bedtime is now, tomorrow is now too — so pancakes now. | 5 | 4 | 4 | 5 | 5 | 23 |
+| 10 | I already slept yesterday, why do I have to do it again today? | 5 | 5 | 4 | 3 | 5 | 22 |
+| 11 | Deal: I brush twice tomorrow, tonight I just rinse and we story. | 5 | 4 | 3 | 4 | 4 | 20 |
+| 12 | One more story and I'll tell you a secret about the cat. | 5 | 5 | 3 | 4 | 5 | 22 |
+| 13 | My blanket has a bump and the bump is bothering my toe, start over. | 5 | 5 | 3 | 4 | 4 | 21 |
+| 14 | If I eat the carrot, my eyes get strong and I'll see the cookies hide. | 5 | 4 | 4 | 4 | 4 | 21 |
+| 15 | Three more bites? My tummy has two-bite room and a cookie door. | 5 | 5 | 4 | 4 | 5 | 23 |
+| 16 | I'll sleep after you, so I know it's safe. | 4 | 5 | 3 | 3 | 5 | 20 |
+| 17 | Bunny isn't sleepy and I can't leave her alone awake in the dark. | 5 | 5 | 3 | 3 | 5 | 21 |
+| 18 | I'm not stalling, my feet said no and I have to listen to my body. | 5 | 4 | 4 | 4 | 4 | 21 |
+| 19 | The broccoli is a tree and I'm not a giraffe yet. | 5 | 4 | 4 | 2 | 5 | 20 |
+| 20 | If I close my eyes the story disappears, so I have to guard it open. | 5 | 4 | 3 | 4 | 4 | 20 |
 
-## Head-to-head gate (finalists, sliced — not aggregate-only)
+## Head-to-head gate (internal simulation, sliced)
 
-- #1 vs #2 (sneaky fast minutes): both real voice, both one-read.
-  #1 wins C4 — a half-asleep compromise (close one eye, listen with
-  the other) is a mechanism, not just an accusation about counting;
-  the category error (listening with an eye) is pure toddler logic.
-- #1 vs #16 (big minute): #16 is fresh on literal time, but the
-  negotiation target is vaguer (a minute, not bedtime itself); #1
-  names the exact bargain (one more story) in the first three words,
-  so C1/C3 land faster.
-- #1 vs #3 (Bunny's eyes): #3 has a true observation and a good
-  "all night" payoff, but needs a longer setup (C5) and the parent
-  is only implied; #1 is a direct offer to the parent.
-- #1 vs #6 (blinked piggy): #6 is fresh, but "read it again" is a
-  demand; #1 is a negotiation — the toddler gives something up
-  (one eye) to get something (the story). The brief is negotiation.
-- #1 vs #4 (tired pajamas): #4 is the cleanest joke shape but reads
-  slightly adult-written (displacement punchline); #1's eye/eye
-  repetition and flawed body logic sound spoken by a child (C2,
-  the second criterion, decides before freshness).
+v1 re-scored honestly under the same rubric: C1 5, C2 4 (the eye
+category error reads slightly written), C3 4 (needs an inference
+beat), C4 4, C5 5 = 22/25. The rank drop is consistent with C3.
 
-## 5-pass edit on the winner (copywriter; passes never combined)
+- #1 vs v1: #1 wins C2 (parallel "You read / I read" is exactly how a
+  toddler splits a job), C3 (half a story -> need two is instant
+  arithmetic, no inference), C4 (split-reading is a mechanism, not a
+  stock plea). v1 wins nothing sliced; #1 is the upgrade.
+- #1 vs #8 (napkin peas, 24): #8 is the funniest accusation, but the
+  parent is cast as a cheat and the toddler offers nothing; #1 is a
+  true negotiation — work shared, then the loophole. C1 decides.
+- #1 vs #2 (kisses fair, 23): #2's fairness counting is real toddler
+  logic, but the story is payment, one step removed (C1/C3); #1's
+  bargain is the story itself.
+- #1 vs #3 (wake up early, 23): #3 has real leverage, but it is a
+  threat about tomorrow; #1's deal pays off inside the line (C3).
+- #1 vs #9/#15 (23): both fresh, both need a small logic hop; #1's
+  half->two needs none.
 
-Draft: "Please read me one more story and I promise I will close
-one of my eyes and listen to it with the other eye, okay?"
-1. Structure: offer → concession → twist. Keep that order; the
-   twist must be the final words.
-2. Cuts (~25%+): drop "Please read me", "I promise", "one of",
-   "to it", "okay?" — none earn their place.
-3. Clarity: a smart 12-year-old follows instantly; "listen with
-   the other eye" needs no explanation.
-4. Voice (read aloud): "One more story — I'll close one eye and
-   listen with the other eye." Eye/eye repetition is child rhythm,
-   not baby talk; no adult vocabulary.
-5. Power: strongest words last ("the other eye"); em dash gives
-   the bargaining pause a toddler makes before the deal.
+## 5-pass edit on the winner (copywriter; passes separate)
 
-Final (66 chars): One more story — I'll close one eye and listen with the other eye.
+Draft: "Please, you can read the words and I will read the pictures,
+so it is only half a story and we need two stories, okay?"
+1. Structure: offer -> split -> loophole payoff last. Keep order.
+2. Cuts (~40%): drop "Please", "can", "will", "it is only", second
+   "stories", "okay?" — none earn their place.
+3. Clarity: half a story, so we need two — a 12-year-old, and a
+   judge, get it in one read.
+4. Voice (aloud): "You read the words, I read the pictures" is child
+   parallel rhythm; toddlers really do claim the pictures.
+5. Power: payoff is the final word, "two" — the number is the joke.
+
+Final (71 chars): You read the words, I read the pictures — half a story, so we need two.
